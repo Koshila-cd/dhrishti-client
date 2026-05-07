@@ -1,0 +1,111 @@
+/* src/pages/OrderSuccessPage.css */
+.success-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.success-container {
+  max-width: 540px;
+  width: 100%;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.success-container.show { opacity: 1; transform: translateY(0); }
+
+.success-icon-wrap {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: rgba(212,175,55,0.1);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 2rem;
+  animation: pulse-gold 2s infinite;
+}
+
+.success-heading {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: var(--ivory);
+}
+
+.success-sub {
+  color: var(--muted);
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+}
+
+.success-order-id {
+  display: inline-block;
+  background: var(--charcoal);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.5rem 1.25rem;
+  font-family: var(--font-accent);
+  font-size: 0.82rem;
+  color: var(--gold);
+  margin-bottom: 3rem;
+}
+
+.success-timeline {
+  text-align: left;
+  background: var(--charcoal);
+  border: 1px solid var(--border-dim);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.timeline-item {
+  display: flex;
+  gap: 1rem;
+  opacity: 0.45;
+  transition: opacity 0.3s;
+}
+.timeline-item.done { opacity: 1; }
+
+.timeline-dot {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--graphite);
+  border: 1px solid var(--border-dim);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  flex-shrink: 0;
+}
+.timeline-item.done .timeline-dot {
+  background: var(--gold-dim);
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.timeline-title {
+  font-weight: 500;
+  font-size: 0.88rem;
+  margin-bottom: 0.2rem;
+}
+.timeline-desc {
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.success-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
